@@ -5,5 +5,5 @@ import react from '@vitejs/plugin-react';
 // (GitHub Pages, Netlify, Vercel, S3 — no extra config needed).
 export default defineConfig({
   plugins: [react()],
-  base: './',
+  base: '/bizuayehu-debele',
 });
